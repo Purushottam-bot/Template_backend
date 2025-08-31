@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtualenv
+.venv/
+venv/
+env/
+ENV/
+
+# Django
+db.sqlite3
+*.log
+
+# Media & Static (generated files)
+media/
+staticfiles/
+
+# Migrations (optional – ignore if you don’t want migrations in git)
+# Uncomment if you prefer not to commit them
+# */migrations/*.py
+# !*/migrations/__init__.py
+
+# Environment variables
+.env
+*.env
+
+# IDEs & Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
